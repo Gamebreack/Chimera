@@ -7,7 +7,7 @@
 
 ## Branches
 
-Work happens on feature branches, which stay local. They merge into `lesk`; only `lesk` is pushed and opened as a pull request against `main`. Branch protection is not available for this repository, so the model relies on discipline.
+Work happens on feature branches, which stay local. They merge into a single development branch (`dev`); only `dev` is pushed and opened as a pull request against `main`. Branch protection is not available for this repository, so the model relies on discipline.
 
 ## Rules a change must keep
 
