@@ -4,6 +4,9 @@ All notable changes to this project are documented here. The format follows [Kee
 
 ## [Unreleased]
 
+### Changed
+- **Branch model wording:** CONTRIBUTING.md and AGENTS.md name a neutral single development branch (`dev`) instead of a personal branch name.
+
 ## [0.2.1] - 2026-11-28
 
 Repository tooling and documentation only; the skill's behavior, statuses and record are unchanged.
